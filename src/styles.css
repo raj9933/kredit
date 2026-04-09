@@ -1,1 +1,98 @@
 /* You can add global styles to this file, and also import other style files */
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+}
+
+/* SECTION */
+.offer {
+  padding: 80px 100px;
+  text-align: center;
+  background: #fff;
+}
+
+/* Heading */
+.offer h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+/* Yellow underline */
+.offer h2::after {
+  content: '';
+  width: 60px;
+  height: 3px;
+  background: #f5b800;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -10px;
+}
+
+/* Container */
+.offer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+/* SIDE CONTENT */
+.offer-side {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  text-align: left;
+}
+
+/* Right align */
+.offer-side.right {
+  text-align: left;
+}
+
+/* Items */
+.offer-item h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.offer-item p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* CENTER IMAGE */
+.offer-center {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+}
+
+.offer-center img {
+  width: 280px;
+}
+
+/* RESPONSIVE (basic) */
+@media (max-width: 900px) {
+  .offer-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .offer-side,
+  .offer-center {
+    width: 100%;
+    text-align: center;
+  }
+}

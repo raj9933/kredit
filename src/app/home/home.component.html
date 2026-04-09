@@ -1,0 +1,182 @@
+<!-- ABOUT SECTION -->
+<section class="about">
+
+  <div class="about-left">
+    <img src="bg-about-us.png" alt="About KreditBee" />
+  </div>
+
+  <div class="about-right">
+
+    <h2>About Us</h2>
+
+    <p>
+      KreditBee is a platform that facilitates loan transactions between borrowers
+      and personal loan providers such as NBFCs/Banks.
+    </p>
+
+    <p>
+      Users can apply for different Loans  with minimal documentation
+      and quick disbursal.
+    </p>
+
+    <!-- APPLY BUTTON -->
+    <button (click)="openForm('Personal Loan')">Apply Now</button>
+
+  </div>
+
+</section>
+
+
+<!-- MODAL FORM -->
+<div class="modal" *ngIf="showForm" (click)="closeForm()">
+
+  <div class="modal-box" (click)="$event.stopPropagation()">
+
+    <span class="close" (click)="closeForm()">✖</span>
+
+    <h2>Apply for {{ selectedLoan }}</h2>
+
+    <form>
+
+      <input type="text" placeholder="Full Name" required />
+      <input type="tel" placeholder="Mobile Number" required />
+      <input type="email" placeholder="Email Address" />
+
+      <select>
+        <option>{{ selectedLoan }}</option>
+        <option>Business Loan</option>
+        <option>Two Wheeler Loan</option>
+        <option>Loan Against Property</option>
+      </select>
+
+      <button type="submit" class="submit-btn">Submit</button>
+
+    </form>
+
+  </div>
+
+</div>
+
+<section class="offer">
+
+  <h2>What We Offer</h2>
+
+  <div class="offer-container">
+
+    <!-- LEFT SIDE -->
+    <div class="offer-side left">
+
+      <div class="offer-item">
+        <h3>Personal Loan</h3>
+        <p>
+          Need funds urgently? Get a personal loan from ₹6,000 to ₹10 Lakhs with
+          flexible EMIs from 6 to 60 months.
+        </p>
+      </div>
+
+      <div class="offer-item">
+        <h3>Business Loan</h3>
+        <p>
+          Expand your business with loans from ₹6,000 to ₹5 Lakhs with flexible repayment options.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- CENTER IMAGE -->
+    <div class="offer-center">
+      <img src="JJEPOb36jKZeLfHdCRF_L4TruXPef-kfP0IQ9L1OMW3sSIr9m35TXMnntfHVovZ4JA_rULp0pRSd3r5LDLZkRr8Bw_Ns1dvYvcCzDMEWNcPG4CM-_ot3ThaLAazGKzLVxHFQO0HUR7W18AAm52T66FCxBNCCJvFcSxXbevXWFjBvhK3hDfUZOttF6-dz52oi.jpg" alt="loan app" />
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="offer-side right">
+
+      <div class="offer-item">
+        <h3>Two Wheeler Loan</h3>
+        <p>
+          Finance your dream ride with loans up to ₹10 Lakhs and flexible tenure.
+        </p>
+      </div>
+
+      <div class="offer-item">
+        <h3>Loan Against Property</h3>
+        <p>
+          Leverage your property for loans up to ₹1 Crore with long-term repayment options.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="why">
+
+  <h2>Why Choose KreditBee</h2>
+
+  <div class="why-grid">
+
+    <div class="why-card">
+      <div class="icon">💰</div>
+      <h3>Lower Interest Rates</h3>
+      <p>Get loans for multiple purposes at lower interest rates.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon">⚡</div>
+      <h3>Fast Processing and Disbursal</h3>
+      <p>Apply online and get money in your bank within minutes.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon">🔁</div>
+      <h3>Easy Repayment Options</h3>
+      <p>Flexible EMI options for convenient repayment.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon">📄</div>
+      <h3>100% Paperless</h3>
+      <p>No paperwork required, everything is fully online.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon">🔒</div>
+      <h3>Safe, Secure and Transparent</h3>
+      <p>Fully secure process with no hidden charges.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon">🏠</div>
+      <h3>Collateral Free</h3>
+      <p>No collateral required for personal loans.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-simple">
+
+  <h2>Get Started In A Few Simple Clicks</h2>
+
+  <p>
+    Evaluate the loan amount you are eligible for and choose an EMI plan that works for you.
+  </p>
+
+  <button>Check Eligibility</button>
+
+</section>
+
+
+<!-- TESTIMONIAL SECTION -->
+<section class="testimonial">
+
+  <h2>Testimonials</h2>
+
+  <p class="testimonial-text">
+    Thanks to KreditBee, I could easily get a loan when I needed one. The loan application process is very simple and easy to understand. All I had to do was download the app, create my profile, and upload the required documents. Once approved, I received funds directly into my bank account and could manage my needs easily—all from home.
+  </p>
+
+</section>
